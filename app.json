@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "ChatBot",
+    "name": "MrBot",
     "slug": "ChatBot",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -20,10 +20,16 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.vickyboys98765.ChatBot"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b5fbf24b-1b4d-4d06-91f4-00bf2dc52650"
+      }
     }
   }
 }
